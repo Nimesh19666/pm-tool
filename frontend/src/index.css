@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* Volcanic Red & Deep Blue Palette */
+
+  /* Primary = Flag Red (Buttons, Progress Bars, Highlights) */
+  --color-primary-50: #fae1e3; /* Very light pink/red */
+  --color-primary-100: #f5c4c7;
+  --color-primary-500: #c1121f; /* Flag Red */
+  --color-primary-600: #a70f1b; /* Darker for hover */
+  --color-primary-700: #8d0c16;
+
+  /* Secondary = Molten Lava (Accents, Errors) */
+  --color-secondary-500: #780000;
+
+  /* Background/Base = Papaya Whip (Soft base for cards) */
+  --color-papaya: #fdf0d5;
+
+  /* Base Text/Deep Containers = Deep Space Blue */
+  --color-slate-900: #003049;
+  --color-slate-800: #004565;
+  --color-slate-700: #005a81;
+
+  /* Info/Borders = Steel Blue */
+  --color-info-500: #669bbc;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  /* Use the light Papaya Whip for the main background */
+  background-color: #fdf0d5;
+  color: #003049; /* Deep Space Blue Text */
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Polished Scrollbar - Steel Blue Thumb */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #669bbc;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #003049;
+}
